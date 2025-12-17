@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.streamlit/
+.env
+frontend/.session_store.json
